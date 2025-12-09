@@ -1,0 +1,21 @@
+.footer {
+  background: #ffffff;
+  border-top: 1px solid #e8ecf1;
+  padding: 2rem;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-content p {
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.footer-subtitle {
+  font-size: 0.875rem;
+}
+
